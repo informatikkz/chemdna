@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>ChemDNA: қазақ шежіресі</title>
+<meta name="description" content="ChemDNA: қазақ шежіресі – заттардың генетикалық байланысын танудың жаңа кілті. 8-сынып химиясына арналған интерактивті оқу ойыны.">
+<meta name="theme-color" content="#13324a">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div id="world"></div>
+<div id="labels"></div>
+<div id="fallback2d" class="hidden"></div>
+
+<header id="hud">
+  <div class="logo"><span id="logoIcon"></span><div>ChemDNA<small>қазақ шежіресі</small></div></div>
+  <div class="steps-mini" id="stepsMini"></div>
+  <div class="grow"></div>
+  <span class="pts" id="pts">0</span>
+  <button class="hbtn" id="btnElder" data-t="help">Ақсақал</button>
+  <button class="hbtn" id="btnSteps" data-t="steps">Жеті қадам</button>
+  <button class="hbtn" id="btnReport" data-t="report">Есеп</button>
+  <div class="lang"><button data-l="kk">ҚАЗ</button><button data-l="ru">РУС</button></div>
+</header>
+
+<div id="elder" class="hidden"><div class="ava" title="Шежіреші ата"></div><div class="bubble"></div></div>
+
+<section id="interior" class="hidden">
+  <div class="in-head"><button class="hbtn" id="btnBack" data-t="back">‹ Ауылға</button><h2 id="inTitle"></h2><div class="band orn-band" id="inBand"></div></div>
+  <div class="in-body" id="inBody"></div>
+</section>
+
+<div id="start">
+  <div class="sb">
+    <div class="orn-band" style="border-radius:8px"></div>
+    <div style="display:flex;justify-content:center;gap:10px;margin-top:12px"><div id="stBoy" style="width:86px;height:86px;border-radius:50%;overflow:hidden;border:3px solid #17a398;background:#e8f7f5"></div><div id="stElder" style="width:86px;height:86px;border-radius:50%;overflow:hidden;border:3px solid #d6a62a;background:#fff6dc"></div></div>
+    <h1 id="stTitle">ChemDNA: <span>қазақ шежіресі</span></h1>
+    <div class="sub" id="stSub"></div>
+    <p id="stInfo" style="line-height:1.5"></p>
+    <input id="stName" maxlength="60" autocomplete="name">
+    <input id="stClass" maxlength="20">
+    <div class="lang" style="justify-content:center;margin:10px auto;width:max-content;border-color:#d6a62a"><button data-l="kk" style="color:#1f2b33">ҚАЗ</button><button data-l="ru" style="color:#1f2b33">РУС</button></div>
+    <button class="btn gold" id="stGo" style="font-size:18px;padding:12px 28px">Ауылға кіру</button>
+    <p class="muted" id="stOff" style="margin-top:12px;font-size:13px"></p>
+    <div class="orn-band" style="border-radius:8px"></div>
+  </div>
+</div>
+
+<div id="toast"></div>
+<div id="printArea"></div>
+
+<script src="vendor/three.min.js"></script>
+<script src="vendor/OrbitControls.js"></script>
+<script src="js/chem.js"></script>
+<script src="js/data.js"></script>
+<script src="js/labdb.js"></script>
+<script src="js/orn.js"></script>
+<script src="js/scene.js"></script>
+<script src="js/app.js"></script>
+<script src="js/labui.js"></script>
+<script src="js/tree.js"></script>
+</body>
+</html>

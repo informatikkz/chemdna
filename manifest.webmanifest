@@ -1,0 +1,13 @@
+{
+  "name": "ChemDNA: қазақ шежіресі",
+  "short_name": "ChemDNA",
+  "description": "Заттардың генетикалық байланысын танудың жаңа кілті — 8-сынып химиясы",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f4e6c6",
+  "theme_color": "#13324a",
+  "lang": "kk",
+  "icons": [{ "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }]
+}
